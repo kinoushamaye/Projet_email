@@ -6,7 +6,7 @@ gem 'rails', '~> 7.0.8'
 gem 'sqlite3', '~> 1.4'
 gem 'puma', '~> 5.0'
 gem 'jbuilder'
-gem 'bcrypt', '~> 3.1.7'
+gem 'bcrypt', '~> 3.1.21'
 gem 'tzinfo-data', platforms: [:windows, :jruby]
 gem 'bootsnap', require: false
 
