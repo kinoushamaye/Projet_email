@@ -17,7 +17,7 @@ group :development, :test do
 end
 
 group :development do
-  gem 'listen', '~> 3.3'
+  gem 'listen', '~> 3.10'
   gem 'spring'
   gem 'letter_opener'
 end
