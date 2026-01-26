@@ -4,7 +4,7 @@ git_source(:github) { |repo| "https://github.com/#{repo}.git" }
 
 gem 'rails', '~> 7.0.8'
 gem 'sqlite3', '~> 1.4'
-gem 'puma', '~> 5.0'
+gem 'puma', '~> 7.2'
 gem 'jbuilder'
 gem 'bcrypt', '~> 3.1.7'
 gem 'tzinfo-data', platforms: [:windows, :jruby]
